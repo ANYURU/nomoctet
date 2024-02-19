@@ -1,8 +1,24 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import { Comfortaa } from "next/font/google";
+import { Raleway } from "next/font/google";
 import "./globals.css";
+import { cn } from "@/lib/utils";
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+});
+
+const comfortta = Comfortaa({
+  subsets: ["latin"],
+  variable: "--font-raleway",
+});
+
+const raleway = Raleway({
+  subsets: ["latin"],
+  variable: "--font-comforttaa",
+});
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -15,8 +31,20 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={inter.className}>{children}</body>
+    <html
+      lang="en"
+      className={cn(
+        "relative h-full font-sans antialiased",
+        inter.variable,
+        comfortta.variable,
+        raleway.variable
+      )}
+    >
+      <body className={cn("relative h-full antialiased font-comfortaa")}>
+        <main className="relative flex flex-col min-h-screen"></main>
+        <div className="flex-grow flex-1"></div>
+        {children}
+      </body>
     </html>
   );
 }
