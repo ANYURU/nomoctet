@@ -7,12 +7,16 @@ import {
   SheetContent,
   SheetHeader,
   SheetTitle,
+  SheetFooter,
 } from "./ui/sheet";
 import { Separator } from "./ui/separator";
-import { formatPrice } from '../lib/utils';
-
+import { formatPrice } from "../lib/utils";
+import { buttonVariants } from "./ui/button";
+import Link from "next/link";
+import { Icons } from "./Icons";
 const Cart = () => {
-  const itemCount = 1;
+  const itemCount = 0;
+  const fee = 1;
   return (
     <Sheet>
       <SheetTrigger className="group -m-2 flex items-center p-2">
@@ -30,7 +34,7 @@ const Cart = () => {
         </SheetHeader>
         {itemCount > 0 ? (
           <>
-            <div className="flex w-ful flex-col pr-6">
+            <div className="flex w-full flex-col pr-6">
               {/* TODO */}
               cart items
             </div>
@@ -43,14 +47,50 @@ const Cart = () => {
                 </div>
                 <div className="flex">
                   <span className="flex-1">Transaction Fee</span>
-                  <span className="flex-1">{formatPrice(1)}</span>
+                  <span className="flex-1">{formatPrice(fee)}</span>
                 </div>
-                
+                <div className="flex">
+                  <span className="flex-1">Total</span>
+                  <span className="flex-1">{formatPrice(fee)}</span>
+                </div>
               </div>
+              <SheetFooter>
+                <SheetTrigger asChild>
+                  <Link
+                    href="/cart"
+                    className={buttonVariants({
+                      className: "w-full",
+                    })}
+                  >
+                    {" "}
+                    Continue to Checkout
+                  </Link>
+                </SheetTrigger>
+              </SheetFooter>
             </div>
           </>
         ) : (
-          <div></div>
+          <div className="flex h-full flex-col items-center justify-center space-y-1">
+            <div
+              className="relative mb-4 h-60 w-60 text-muted-foreground"
+              aria-hidden="true"
+            >
+              <Icons.emptyCart className="h-full w-full"></Icons.emptyCart>
+            </div>
+            <div className="text-xl font-semibold">Your cart is empty</div>
+            <SheetTrigger asChild>
+              <Link
+                href="/products"
+                className={buttonVariants({
+                  variant: "link",
+                  size: "sm",
+                  className: "text-sm text-muted-foreground",
+                })}
+              >
+                Add items to your cart to checkout
+              </Link>
+            </SheetTrigger>
+          </div>
         )}
       </SheetContent>
     </Sheet>
