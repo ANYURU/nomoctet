@@ -41,7 +41,7 @@ export default function RootLayout({
         raleway.variable
       )}
     >
-      <body className={cn("relative h-full antialiased", raleway.className)}>
+      <body className={cn("relative h-full antialiased", inter.className)}>
         <main className="relative flex flex-col min-h-screen">
           <Navbar />
           <div className="flex-grow flex-1">{children}</div>
