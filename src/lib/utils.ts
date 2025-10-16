@@ -1,5 +1,6 @@
 import { type ClassValue, clsx } from "clsx";
 import { twMerge } from "tailwind-merge";
+import { APIResponseData } from "./types/types";
 
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
@@ -23,3 +24,9 @@ export function formatPrice(
     maximumFractionDigits: 2,
   }).format(numericPrice);
 }
+
+export const getImageUrls = (
+  data: APIResponseData<"plugin::upload.file">[] | null | undefined
+) => {
+  return data?.map((image) => image.attributes.url) || [];
+};

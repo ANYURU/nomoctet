@@ -30,7 +30,7 @@ const Cart = () => {
       </SheetTrigger>
       <SheetContent className="flex w-full flex-col pr-0 sm:max-w-lg">
         <SheetHeader className="space-y-2.5 pr-6">
-          <SheetTitle>Cart (0)</SheetTitle>
+          <SheetTitle className="font-raleway">Cart (0)</SheetTitle>
         </SheetHeader>
         {itemCount > 0 ? (
           <>
@@ -77,7 +77,7 @@ const Cart = () => {
             >
               <Icons.emptyCart className="h-full w-full"></Icons.emptyCart>
             </div>
-            <div className="text-xl font-semibold">Your cart is empty</div>
+            <div className="text-xl font-semibold font-raleway">Your cart is empty</div>
             <SheetTrigger asChild>
               <Link
                 href="/products"

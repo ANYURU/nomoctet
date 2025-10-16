@@ -3,6 +3,8 @@ import { buttonVariants } from "@/components/ui/button";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { ArrowDownToLine, CheckCircle, Leaf } from "lucide-react";
+import ProductReel from "@/components/ProductReel";
+import { Suspense } from "react";
 
 const perks = [
   {
@@ -24,16 +26,22 @@ const perks = [
       "We've pledged 1% of sales to the preservation and restoration of the natural environment.",
   },
 ];
+
+const productReel = {
+  title: "Brand new",
+  href: "/products",
+};
+
 export default function Home() {
   return (
     <>
       <MaxWidthWrapper>
         <div className="py-20 mx-auto text-center flex flex-col items-center max-w-3xl">
-          <h1 className="text-4xl font-bold tracking-tight text-black sm:text-6xl">
+          <h1 className="text-4xl font-bold tracking-tight text-black sm:text-6xl font-raleway">
             Your marketplace for high-quality{" "}
             <span className="text-orange-500">digital products</span>.
           </h1>
-          <p className="mt-6 text-lg max-w-prose text-muted-foreground">
+          <p className="mt-6 max-w-prose text-muted-foreground">
             Welcome to Nomoctet, Every product on our platform is verified by
             our team to ensure our highest quality standards.
           </p>
@@ -45,7 +53,7 @@ export default function Home() {
           </div>
         </div>
 
-        {/* TODO: List products */}
+        <ProductReel title={productReel.title} href={productReel.href} />
       </MaxWidthWrapper>
 
       <section className="border-t border-gray-200 bg-gray-50">
@@ -62,7 +70,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="mt-6 md:ml-4 md:mt-0 lg:ml-0 lg:mt-6">
-                  <h3 className="text-base font-medium text-gray-900">
+                  <h3 className="text-base font-medium text-gray-900 font-raleway">
                     {perk.name}
                   </h3>
                   <p className="mt-3 text-sm text-muted-foreground">

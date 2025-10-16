@@ -73,9 +73,9 @@ const config = {
         "accordion-up": "accordion-up 0.2s ease-out",
       },
       fontFamily: {
-        raleway: ["var(font-raleway)"],
-        comfortaa: ["var(font-comfortaa)"],
-        inter: ["var(font-inter)"],
+        raleway: ["var(--font-raleway)"],
+        comfortaa: ["var(--font-comfortaa)"],
+        inter: ["var(--font-inter)"],
       },
     },
   },

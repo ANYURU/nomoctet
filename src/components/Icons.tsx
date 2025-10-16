@@ -298,4 +298,136 @@ export const Icons = {
       </svg>
     );
   },
+  emailSent: (props: LucideProps) => {
+    return (
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        xmlnsXlink="http://www.w3.org/1999/xlink"
+        version="1.1"
+        {...props}
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          className="h-full w-full"
+          viewBox="0 0 24 24"
+        >
+          <path
+            fill="#ff8a01"
+            d="M14.077 16.79a.75.75 0 00-.448-.489l-3.857-1.5a.748.748 0 00-1.022.699v6.75a.751.751 0 001.354.444l3.857-5.25a.748.748 0 00.116-.654z"
+            className="color2196f3 svgShape"
+          ></path>
+          <path
+            fill="#ffab00"
+            d="M23.685.139a.75.75 0 00-.782-.054l-22.5 11.75a.752.752 0 00.104 1.375l19.75 6.75a.753.753 0 00.985-.599l2.75-18.5a.751.751 0 00-.307-.722z"
+            className="color64b5f6 svgShape"
+          ></path>
+        </svg>
+      </svg>
+    );
+  },
+  emailVerified: (props: LucideProps) => {
+    return (
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        xmlnsXlink="http://www.w3.org/1999/xlink"
+        {...props}
+        version="1.1"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          className="h-full width-full"
+          viewBox="0 0 128 128"
+        >
+          <defs>
+            <linearGradient
+              id="a"
+              x1="55.12"
+              x2="65.67"
+              y1="12.95"
+              y2="105.94"
+              gradientUnits="userSpaceOnUse"
+            >
+              <stop
+                className="stopColorc8cdd3 svgShape"
+                offset="0"
+                stopColor="#ff5b00"
+              ></stop>
+              <stop
+                className="stopColore7e8ea svgShape"
+                offset="0.45"
+                stopColor="#ffab00"
+              ></stop>
+              <stop
+                className="stopColord6dade svgShape"
+                offset="1"
+                stopColor="#ff8a01"
+              ></stop>
+            </linearGradient>
+            <linearGradient
+              id="b"
+              x1="61.03"
+              x2="60.07"
+              y1="48.24"
+              y2="181.68"
+              gradientUnits="userSpaceOnUse"
+            >
+              <stop
+                className="stopColorc8cdd3 svgShape"
+                offset="0"
+                stopColor="#ff5b00"
+              ></stop>
+              <stop
+                className="stopColore7e8ea svgShape"
+                offset="0.77"
+                stopColor="#ffab00"
+              ></stop>
+              <stop
+                className="stopColord6dade svgShape"
+                offset="1"
+                stopColor="#ff8a01"
+              ></stop>
+            </linearGradient>
+            <linearGradient
+              id="c"
+              x1="101.17"
+              x2="101.17"
+              y1="109.9"
+              y2="69.89"
+              gradientUnits="userSpaceOnUse"
+            >
+              <stop
+                className="stopColorb3b3b3 svgShape"
+                offset="0.01"
+                stopColor="#ff2f00"
+              ></stop>
+              <stop
+                className="stopColorccc svgShape"
+                offset="1"
+                stopColor="#ffca00"
+              ></stop>
+            </linearGradient>
+          </defs>
+          <g data-name="Layer 18">
+            <path
+              fill="url(#a)"
+              d="M117.17 31.41V99.8a6 6 0 01-6 6H10.1a4.93 4.93 0 01-4.93-4.93V31L15 40l42.76 39.05a5.43 5.43 0 007.32 0l42.23-38.62z"
+            ></path>
+            <path
+              fill="url(#b)"
+              d="M117.17 27.13v4.28l-9.86 9-42.23 38.64a5.43 5.43 0 01-7.32 0L15 40l-9.83-9v-3.87a4.93 4.93 0 014.93-4.93h102.14a4.93 4.93 0 014.93 4.93z"
+            ></path>
+            <path
+              fill="url(#c)"
+              d="M122.83 90a21.13 21.13 0 01-.46 4.45 21.66 21.66 0 110-8.9 21.06 21.06 0 01.46 4.45z"
+            ></path>
+            <path
+              fill="#fff"
+              d="M117.55 81.1L97.3 101.35a1.68 1.68 0 01-1.19.5 1.71 1.71 0 01-1.2-.5L84.79 91.23a1.69 1.69 0 012.39-2.39l8.93 8.93 19-19a1.69 1.69 0 012.39 2.38z"
+              className="colorfff svgShape"
+            ></path>
+          </g>
+        </svg>
+      </svg>
+    );
+  },
 };

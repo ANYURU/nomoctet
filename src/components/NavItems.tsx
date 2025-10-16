@@ -16,7 +16,6 @@ const NavItems = () => {
 
   useEffect(() => {
     const handler = (event: KeyboardEvent) => {
-      console.log("Key: ", event.key);
       if (event.key === "Escape") {
         setActiveIndex(() => null);
       }
